@@ -6,6 +6,6 @@ Command the Destroyer or Submarine in a turn-based naval duel on iPhone and iPad
 
 Play against Standard, Expert or Admiral AI, share one device with Pass-and-Play, or connect through Apple Game Center.
 
-For help, email [salvatoreangelone@gmail.com](mailto:salvatoreangelone@gmail.com). Include your device model, system version, game mode and the steps that led to the issue.
+For help, email [silentwakesupport@icloud.com](mailto:silentwakesupport@icloud.com). Include your device model, system version, game mode and the steps that led to the issue.
 
 ![Silent Wake artwork](docs/images/horizon.webp)
